@@ -1,1 +1,1 @@
-# MPC-LSTM-BMG
+# MPC-LSTM-BMG para CBA 2026
